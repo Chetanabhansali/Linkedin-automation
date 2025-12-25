@@ -1,0 +1,17 @@
+# Environment variables
+.env
+
+# Session data
+internal/storage/cookies.json
+
+# Go build artifacts
+/bin/
+/pkg/
+*.exe
+*.out
+
+# IDE / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
