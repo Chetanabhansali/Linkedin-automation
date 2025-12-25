@@ -24,3 +24,44 @@ func Login(page *rod.Page) error {
 
 	return nil
 }
+
+// package auth
+
+// import (
+// 	"log"
+// 	"time"
+
+// 	"github.com/go-rod/rod"
+
+// 	"linkedin-automation/internal/config"
+// 	"linkedin-automation/internal/storage"
+// )
+
+// func EnsureLogin(page *rod.Page, cfg config.Config) {
+// 	storage.LoadCookies(page)
+
+// 	page.MustWaitLoad()
+
+// 	if isLoggedIn(page) {
+// 		log.Println("Already logged in using cookies")
+// 		return
+// 	}
+
+// 	log.Println("Logging in manually")
+
+// 	page.MustNavigate("https://www.linkedin.com/login")
+// 	page.MustWaitLoad()
+
+// 	page.MustElement(`#username`).MustInput(cfg.Email)
+// 	page.MustElement(`#password`).MustInput(cfg.Password)
+// 	page.MustElement(`button[type=submit]`).MustClick()
+
+// 	time.Sleep(5 * time.Second)
+
+// 	storage.SaveCookies(page)
+// }
+
+// func isLoggedIn(page *rod.Page) bool {
+// 	url := page.MustInfo().URL
+// 	return len(url) > 0 && url != "https://www.linkedin.com/login"
+// }
