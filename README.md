@@ -76,13 +76,6 @@ This project implements **mandatory stealth mechanisms** + multiple advanced tec
 
 These simulate authentic user presence, behavior unpredictability, and natural browsing rhythm.
 
-### Disclaimer:
-This project is built **ONLY** for:
-- Educational Learning  
-- Technical Evaluation  
-- Demonstrating Browser Automation Concepts  
 
-### Demonstartion link:
-https://www.loom.com/share/1e15ba78905940ef9ba5c23c6018efa8
 
 
